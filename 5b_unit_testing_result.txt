@@ -1,0 +1,10 @@
+test_anger (__main__.TestEmotionDetector) ... ok
+test_disgust (__main__.TestEmotionDetector) ... ok
+test_fear (__main__.TestEmotionDetector) ... ok
+test_joy (__main__.TestEmotionDetector) ... ok
+test_sadness (__main__.TestEmotionDetector) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.572s
+
+OK
